@@ -1,0 +1,1 @@
+require("tiny-lastplace").setup()
